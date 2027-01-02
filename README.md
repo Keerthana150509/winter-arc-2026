@@ -11,7 +11,7 @@ Prerequisites
 Steps to Run via Terminal
 1. Clone or download this repository:
    ```bash
-   git clone <your-repository-link>
+   git clone <https://github.com/Keerthana150509/winter-arc-2026>
    cd winter-arc-2026
    ```
 2. Compile the C program:
